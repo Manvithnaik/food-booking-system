@@ -39,7 +39,8 @@ export default function Home() {
   const fetchFoods = async () => {
     setIsLoadingFoods(true)
     try {
-      const response = await fetch("http://localhost:5000/api/foods")
+      const response = await fetch("https://food-booking-backend-nhl7.onrender.com/api/foods")
+
       const data = await response.json()
       console.log("[v0] Fetched foods from API:", data)
       setFoods(data)

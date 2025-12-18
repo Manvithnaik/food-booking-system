@@ -41,7 +41,7 @@ export default function OrderPanel({ cart, updateQuantity, userId, onOrderSucces
 
       console.log("[v0] Placing order:", orderData)
 
-      const response = await fetch("http://localhost:5000/api/orders", {
+      const response = await fetch("https://food-booking-backend-nhl7.onrender.com/api/orders", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
